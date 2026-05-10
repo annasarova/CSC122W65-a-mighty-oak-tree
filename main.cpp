@@ -3,7 +3,7 @@
 #include "src/hello.hpp"
 
 int main() {
-    std::cout << "=== SUIRREL TREE ====" << std::endl;
+    std::cout << "=== SQUIRREL TREE ====" << std::endl;
 
     Squirrel cheeks("Cheeks");
     Node<Squirrel> node_one(&cheeks);
